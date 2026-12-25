@@ -7,8 +7,23 @@ My active location will keep updating
 VIDEO CRAFT- NY POV OBSERVATIONS - CRAFT  POTENIALS 
 
 
+
 https://youtu.be/_vFC2iE3hTU?is=UVzpGfryRg8hNKdG
 
+
+
+https://youtube.com/playlist?list=PLcMJ-U4wijpw&si=QCHvarKdPmp3x9HB
+
+
+
+IMPERSONATION OF LAWYERS AND ATTORNEY:
+
+CLAIMING COVID 19 EMERGENCY:
+
+
+
+INGER HAMPTON CHANDLER 
+https://youtu.be/Idj3JQ7Wio0?is=DK-PptkJ6xTSikZr
 
 
 
