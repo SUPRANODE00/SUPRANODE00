@@ -1,5 +1,64 @@
 ---
 
+ACTIVE "COLD-BLOOD MURDER" THREAT POTENTIALS.
+
+My active location will keep updating 
+
+
+
+start with 
+
+https://youtu.be/aGoGNj2QV60?is=ixkXsTf-sx98jYBm
+
+
+1205 Witter Street, Pasadena Texas 77506 8328977077
+
+scan grid from router and Alife management, FINRA based policies 
+effecting the detachment and reason for the Islanding Potentials
+
+
+https://youtu.be/vbRDcu-1G-Y?is=eapotcbih0ufoLTr
+
+as I post this 
+here is my EMAIL with time-stamp: 
+
+
+
+
+
+Dear Full Sail University Administration,
+
+I am submitting this notice to document my reported location and the timestamp displayed in my Google Maps screenshots.
+
+Student: Erik Ivan Rivera
+Student Email: EIRivera@student.fullsail.edu
+
+Location Information:
+Area: Cavalcade Street and Kashmere Street, Houston, Texas
+Nearby mapped building: 4504
+Location evidence: Two Google Maps screenshots
+Screenshot timestamp: 6:05 PM
+Date of submission: December 24, 2026
+Time zone: Central Standard Time (UTC-6)
+
+The screenshots display my device's approximate GPS position. The building number is visible on the map but does not independently establish my exact street address.
+
+Please acknowledge receipt of this notification and retain it as a record of my submitted location information.
+
+Respectfully,
+
+Erik Ivan Rivera
+EIRivera@student.fullsail.edu
+
+
+
+
+
+_____________
+
+
+
+
 ## Erik Ivan Rivera — Biography, Websites, Resume, Interview & Advocacy
 
 **D3M13N CAPSULECRAFT** — Houston, Texas conceptual architecture & development.
