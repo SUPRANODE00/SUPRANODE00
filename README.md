@@ -4,11 +4,16 @@ ACTIVE "COLD-BLOOD MURDER" THREAT POTENTIALS.
 
 My active location will keep updating 
 
+
 VIDEO CRAFT- NY POV OBSERVATIONS - CRAFT  POTENIALS 
 
+state source detachment: https://youtu.be/ibmVmFP2RlQ?is=m2g4JB-S9vwirsow
 
 
-https://youtu.be/_vFC2iE3hTU?is=UVzpGfryRg8hNKdG
+
+
+
+https://youtu.be/_vFC2iE3hTU?is=UVzpGfryRg8hNKdG 
 
 
 
